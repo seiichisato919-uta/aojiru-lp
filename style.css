@@ -73,6 +73,34 @@ em {
 .sp-only { display: inline; }
 
 /* ========================================
+   キービジュアル
+   ======================================== */
+.key-visual {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 52px; /* stickyヘッダー分のオフセット */
+}
+
+.key-visual-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 520px) {
+  .key-visual {
+    height: 280px;
+  }
+  .key-visual-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+/* ========================================
    ヘッダー
    ======================================== */
 .header {
